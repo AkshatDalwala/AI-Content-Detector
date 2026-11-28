@@ -1,0 +1,24 @@
+============================================================
+RAID MODEL — HC3 CROSS-DATASET EVALUATION
+============================================================
+Checkpoint epoch: 1
+HC3 test examples: 5,274
+Accuracy: 58.78%
+Macro F1: 58.74%
+Unknown-token rate: 4.82%
+
+Confusion matrix (rows=true, columns=predicted)
+Class order: Human, AI-generated
+[[1629 1008]
+ [1166 1471]]
+
+              precision    recall  f1-score   support
+
+       Human       0.58      0.62      0.60      2637
+AI-generated       0.59      0.56      0.58      2637
+
+    accuracy                           0.59      5274
+   macro avg       0.59      0.59      0.59      5274
+weighted avg       0.59      0.59      0.59      5274
+
+No retraining or HC3-specific calibration was performed.

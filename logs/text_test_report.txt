@@ -1,0 +1,18 @@
+Checkpoint epoch: 6
+Best validation accuracy: 98.53%
+Test examples: 5,274
+Test accuracy: 98.33%
+
+Class order: ['Human', 'AI-generated']
+Confusion matrix:
+[[2606   31]
+ [  57 2580]]
+
+              precision    recall  f1-score   support
+
+       Human     0.9786    0.9882    0.9834      2637
+AI-generated     0.9881    0.9784    0.9832      2637
+
+    accuracy                         0.9833      5274
+   macro avg     0.9834    0.9833    0.9833      5274
+weighted avg     0.9834    0.9833    0.9833      5274

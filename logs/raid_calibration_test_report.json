@@ -1,0 +1,23 @@
+{
+  "test_examples": 4732,
+  "temperature": 1.3245842034603184,
+  "before_calibration": {
+    "accuracy": 0.9378698224852071,
+    "log_loss": 0.17191153764724731,
+    "brier": 0.09789303879646723,
+    "ece": 0.02203618935982458,
+    "human_predictions": 2494,
+    "ai_predictions": 2238,
+    "mean_confidence": 0.958053708076477
+  },
+  "after_calibration": {
+    "accuracy": 0.9378698224852071,
+    "log_loss": 0.16524294018745422,
+    "brier": 0.09564235962082136,
+    "ece": 0.009539727250701348,
+    "human_predictions": 2494,
+    "ai_predictions": 2238,
+    "mean_confidence": 0.937096118927002
+  },
+  "note": "Temperature was fitted on validation data. These test results are evaluation only."
+}

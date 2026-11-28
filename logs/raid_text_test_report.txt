@@ -1,0 +1,22 @@
+Checkpoint epoch: 1
+Best validation accuracy: 93.64%
+Test examples: 4732
+Test loss: 0.171912
+Test accuracy: 0.937870
+AI precision: 0.962913
+AI recall: 0.910820
+AI F1-score: 0.936142
+
+Confusion matrix:
+[[2283   83]
+ [ 211 2155]]
+
+Classification report:
+              precision    recall  f1-score   support
+
+       Human     0.9154    0.9649    0.9395      2366
+AI-generated     0.9629    0.9108    0.9361      2366
+
+    accuracy                         0.9379      4732
+   macro avg     0.9392    0.9379    0.9378      4732
+weighted avg     0.9392    0.9379    0.9378      4732

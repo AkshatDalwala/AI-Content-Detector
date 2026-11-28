@@ -1,0 +1,16 @@
+Checkpoint epoch: 7
+Test accuracy: 0.954600
+Class order: ['FAKE', 'REAL']
+
+Confusion matrix (rows=true, columns=predicted):
+[[9655  345]
+ [ 563 9437]]
+
+              precision    recall  f1-score   support
+
+        FAKE     0.9449    0.9655    0.9551     10000
+        REAL     0.9647    0.9437    0.9541     10000
+
+    accuracy                         0.9546     20000
+   macro avg     0.9548    0.9546    0.9546     20000
+weighted avg     0.9548    0.9546    0.9546     20000

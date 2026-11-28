@@ -1,0 +1,18 @@
+metric,value
+test_accuracy,0.954600
+FAKE_precision,0.944901
+FAKE_recall,0.965500
+FAKE_f1-score,0.955090
+FAKE_support,10000.000000
+REAL_precision,0.964731
+REAL_recall,0.943700
+REAL_f1-score,0.954100
+REAL_support,10000.000000
+macro avg_precision,0.954816
+macro avg_recall,0.954600
+macro avg_f1-score,0.954595
+macro avg_support,20000.000000
+weighted avg_precision,0.954816
+weighted avg_recall,0.954600
+weighted avg_f1-score,0.954595
+weighted avg_support,20000.000000

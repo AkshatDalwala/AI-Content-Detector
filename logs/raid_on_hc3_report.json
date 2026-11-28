@@ -1,0 +1,50 @@
+{
+  "evaluation": "RAID-trained model evaluated on HC3 test set",
+  "checkpoint_epoch": 1,
+  "test_examples": 5274,
+  "accuracy": 0.5877891543420554,
+  "macro_f1": 0.5874188632273234,
+  "confusion_matrix": [
+    [
+      1629,
+      1008
+    ],
+    [
+      1166,
+      1471
+    ]
+  ],
+  "class_order": [
+    "Human",
+    "AI-generated"
+  ],
+  "classification_report": {
+    "Human": {
+      "precision": 0.5828264758497317,
+      "recall": 0.6177474402730375,
+      "f1-score": 0.5997790868924889,
+      "support": 2637.0
+    },
+    "AI-generated": {
+      "precision": 0.5933844292053247,
+      "recall": 0.5578308684110732,
+      "f1-score": 0.575058639562158,
+      "support": 2637.0
+    },
+    "accuracy": 0.5877891543420554,
+    "macro avg": {
+      "precision": 0.5881054525275282,
+      "recall": 0.5877891543420554,
+      "f1-score": 0.5874188632273234,
+      "support": 5274.0
+    },
+    "weighted avg": {
+      "precision": 0.5881054525275282,
+      "recall": 0.5877891543420554,
+      "f1-score": 0.5874188632273235,
+      "support": 5274.0
+    }
+  },
+  "unknown_token_rate": 0.04821532827179443,
+  "note": "No retraining or HC3-specific calibration was performed. This measures cross-dataset generalization."
+}

@@ -1,0 +1,39 @@
+RAID DATASET AUDIT
+========================================
+Input file: data/raid/raw/raid_full.jsonl
+Clean output: data/raid/raw/raid_full_clean.jsonl
+Total input lines: 499,247
+Valid records written: 499,246
+Invalid JSON/records skipped: 1
+Records with empty text skipped: 0
+
+LABEL COUNTS (0=Human, 1=AI)
+  0: 31,030
+  1: 468,216
+
+DOMAIN COUNTS
+  abstracts: 359,987
+  books: 21,371
+  news: 21,360
+  reddit: 21,348
+  wiki: 21,348
+  recipes: 21,264
+  poetry: 21,252
+  reviews: 11,316
+
+MODEL COUNTS
+  llama-chat: 61,053
+  gpt2: 61,053
+  mistral: 61,053
+  mistral-chat: 61,053
+  mpt: 57,521
+  mpt-chat: 57,521
+  human: 31,030
+  gpt3: 22,201
+  cohere: 21,904
+  chatgpt: 21,619
+  gpt4: 21,619
+  cohere-chat: 21,619
+
+INVALID LINE EXAMPLES
+Line 359988: invalid JSON
